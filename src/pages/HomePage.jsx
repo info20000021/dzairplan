@@ -3,6 +3,7 @@ import { useRoute } from '../hooks/useRoute'
 import { Button, Input } from '../components/ui'
 import { DESTINATIONS, DESTINATION_COLLECTIONS } from '../data/destinations'
 import { wilayaName } from '../data/geography'
+import DestinationMedia from '../components/DestinationMedia'
 import Footer from '../components/Footer'
 
 export default function HomePage() {
@@ -48,10 +49,10 @@ export default function HomePage() {
           <div className="destinations-grid">
             {DESTINATIONS.slice(0, 3).map((dest) => (
               <div key={dest.id} className="destination-card">
-                <div className="destination-card__header">
+                <DestinationMedia coverImage={dest.coverImage} alt={language === 'ar' ? dest.nameAr : dest.nameFr}>
                   <h3>{language === 'ar' ? dest.nameAr : dest.nameFr}</h3>
                   <p>{wilayaName(dest.wilayaCode, language)}</p>
-                </div>
+                </DestinationMedia>
               </div>
             ))}
           </div>

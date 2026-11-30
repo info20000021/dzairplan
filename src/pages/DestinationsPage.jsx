@@ -7,6 +7,7 @@ import {
   destinationsByTag,
 } from '../data/destinations'
 import { Card, Pill, EmptyState, Button } from '../components/ui'
+import DestinationMedia from '../components/DestinationMedia'
 import { wilayaName } from '../data/geography'
 import { formatEstimateRange } from '../utils/currency'
 
@@ -19,10 +20,10 @@ function DestinationCard({ dest, lang, onPlan }) {
 
   return (
     <Card className="destination-card">
-      <div className="destination-card__header">
+      <DestinationMedia coverImage={dest.coverImage} alt={name}>
         <h3 className="destination-card__title">{name}</h3>
         <span className="destination-card__region">{wilayaName(dest.wilayaCode, lang)}</span>
-      </div>
+      </DestinationMedia>
       <div className="destination-card__body">
         <p className="destination-card__desc">{desc}</p>
         <div className="destination-card__meta">
