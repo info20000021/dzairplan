@@ -28,6 +28,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Solo', 'Groupes'],
     tags: ['culture', 'ville', 'histoire'],
     priceEstimate: { min: 2500, max: 6000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'oran-santa-cruz',
@@ -47,6 +50,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes', 'Solo'],
     tags: ['ville', 'mer', 'culture'],
     priceEstimate: { min: 3000, max: 7000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'constantine-ponts',
@@ -66,6 +72,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Couples', 'Familles', 'Solo'],
     tags: ['culture', 'ville', 'histoire'],
     priceEstimate: { min: 2500, max: 6500 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'bejaia-gouraya',
@@ -85,6 +94,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Solo'],
     tags: ['mer', 'nature', 'ville'],
     priceEstimate: { min: 3000, max: 7500 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'jijel-cotes',
@@ -104,6 +116,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['mer', 'nature'],
     priceEstimate: { min: 3000, max: 7000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'tlemcen-mechouar',
@@ -123,6 +138,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Solo', 'Groupes'],
     tags: ['culture', 'histoire', 'ville'],
     priceEstimate: { min: 2000, max: 5500 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'ghardaia-mzab',
@@ -142,6 +160,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Couples', 'Familles', 'Groupes'],
     tags: ['culture', 'histoire', 'oasis'],
     priceEstimate: { min: 3500, max: 8000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'timimoun-oasis',
@@ -161,6 +182,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Aventuriers', 'Couples', 'Groupes'],
     tags: ['oasis', 'désert', 'nature'],
     priceEstimate: { min: 4000, max: 9000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'taghit-dunes',
@@ -180,6 +204,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Aventuriers', 'Couples', 'Groupes'],
     tags: ['désert', 'oasis', 'nature'],
     priceEstimate: { min: 4000, max: 9000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'djenet-tassili',
@@ -199,6 +226,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Aventuriers', 'Groupes', 'Solo'],
     tags: ['désert', 'nature', 'histoire', 'aventure'],
     priceEstimate: { min: 7000, max: 16000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'tamanrasset-hoggar',
@@ -218,6 +248,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Aventuriers', 'Groupes'],
     tags: ['désert', 'montagne', 'nature', 'aventure'],
     priceEstimate: { min: 6000, max: 15000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'annaba-hipponne',
@@ -237,6 +270,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['culture', 'histoire', 'mer'],
     priceEstimate: { min: 3000, max: 7000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'timgad-romain',
@@ -256,6 +292,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['culture', 'histoire'],
     priceEstimate: { min: 2000, max: 5500 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'biskra-portes-desert',
@@ -275,6 +314,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['oasis', 'désert', 'nature'],
     priceEstimate: { min: 2500, max: 6000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'el-oued-coupoles',
@@ -294,6 +336,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Couples', 'Groupes', 'Solo'],
     tags: ['oasis', 'ville', 'culture'],
     priceEstimate: { min: 2500, max: 6000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'tipaza-romain',
@@ -313,6 +358,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['culture', 'histoire', 'mer'],
     priceEstimate: { min: 2500, max: 6000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'setif-ain-el-fouara',
@@ -332,6 +380,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Solo'],
     tags: ['ville', 'culture', 'nature'],
     priceEstimate: { min: 2000, max: 5000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'mostaganem-plages',
@@ -349,6 +400,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['mer', 'ville'],
     priceEstimate: { min: 2500, max: 6000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'ouargla-ksar',
@@ -368,6 +422,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Aventuriers', 'Couples', 'Groupes'],
     tags: ['oasis', 'désert', 'culture'],
     priceEstimate: { min: 3000, max: 7000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'khenchela-aures',
@@ -387,6 +444,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['montagne', 'nature'],
     priceEstimate: { min: 2500, max: 6000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
   {
     id: 'tizi-ouzou-kabylie',
@@ -404,6 +464,9 @@ export const DESTINATIONS = [
     travelerProfiles: ['Familles', 'Couples', 'Groupes'],
     tags: ['montagne', 'culture', 'nature'],
     priceEstimate: { min: 2000, max: 5000 },
+    coverImage: null,
+    images: [],
+    videos: [],
   },
 ]
 
